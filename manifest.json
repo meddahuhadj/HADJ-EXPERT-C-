@@ -1,0 +1,24 @@
+{
+  "name": "HADJ C/C++ EXPERT",
+  "short_name": "CExpert",
+  "description": "Assistant expert C Hadj avec caméra",
+  "start_url": "./?v=1776194754",
+  "display": "standalone",
+  "background_color": "#1a1a1a",
+  "theme_color": "#0D47A1",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png?v=1776194754",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png?v=1776194754",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
